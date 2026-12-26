@@ -1,0 +1,4 @@
+STUDENT MANAGEMENT DETAILS:
+Name: Anu
+USN: 123
+Department: CSE
